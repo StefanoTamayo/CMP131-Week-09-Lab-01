@@ -1,5 +1,11 @@
+#Stefano Tamayo
+#CMP-131
+#Week 9
+#Lab 1
+#Celsius Temp Converter
+# 12/10/26
 def celsius(Ftemp):
-    C=0.3333334*(Ftemp-32)
+    C=5/9*(Ftemp-32)
     return C
 
 def display(C):

@@ -1,10 +1,16 @@
+#Stefano Tamayo
+#CMP-131
+#Week 9
+#Lab 1
+#Kinetic Energy
+# 12/10/26
 def kineticEnergy(m, v):
     KE=0.5*m*(v**2)
     return (KE)
 
 
 def display(KE):
-    print("The value of kinetic energy is", KE)
+    print("The value of kinetic energy is", KE, "Joules")
 
 
 
